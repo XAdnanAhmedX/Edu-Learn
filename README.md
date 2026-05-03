@@ -1,11 +1,24 @@
+# Edu-Learn
 
-  # Interactive Learning Management System
+Web Programming Course Project EduLearn, LMS.
 
-  This is a code bundle for Interactive Learning Management System. The original project is available at https://www.figma.com/design/HtfuCMtLZqiLFt2VkPNdkT/Interactive-Learning-Management-System.
+This repository contains:
 
-  ## Running the code
+- Original Figma Make export source (React/Tailwind) as backup.
+- New beginner-friendly vanilla frontend in `frontend/` (HTML/CSS/JavaScript).
 
-  Run `npm i` to install the dependencies.
+## Project source
 
-  Run `npm run dev` to start the development server.
-  
+Original design source:
+
+- https://www.figma.com/design/HtfuCMtLZqiLFt2VkPNdkT/Interactive-Learning-Management-System
+
+## Running existing React export (optional backup build)
+
+Run `npm i` to install dependencies.
+
+Run `npm run dev` to start the development server.
+
+## Beginner frontend entry point
+
+Open `frontend/index.html` in the browser.
