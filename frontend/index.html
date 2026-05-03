@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduLearn LMS - Home</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a href="./index.html" class="brand">EduLearn LMS</a>
+        <nav class="nav-links">
+          <a class="nav-link" data-nav href="index.html">Home</a>
+          <a class="nav-link" href="./student/index.html">Student</a>
+          <a class="nav-link" href="./teacher/index.html">Teacher</a>
+          <a class="nav-link" href="./admin/index.html">Admin</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero">
+        <h1>Interactive Learning Management System</h1>
+        <p>
+          A beginner-friendly LMS frontend built from your Figma Make direction.
+          Students learn, teachers manage learning content, and admins keep the platform healthy.
+        </p>
+        <a class="btn" href="./student/index.html">Start as Student</a>
+      </section>
+
+      <section class="grid grid-3">
+        <!-- Student card -->
+        <article class="card">
+          <span class="badge">Student</span>
+          <h3>Learn and complete courses</h3>
+          <p class="muted">Enroll in courses, watch lessons, attempt quizzes, and submit assignments.</p>
+          <a class="btn btn-outline" href="./student/index.html">Go to Student Dashboard</a>
+        </article>
+
+        <!-- Teacher card -->
+        <article class="card">
+          <span class="badge">Teacher</span>
+          <h3>Build engaging course content</h3>
+          <p class="muted">Upload videos/PDFs, create quizzes and assignments, and mark student work.</p>
+          <a class="btn btn-outline" href="./teacher/index.html">Go to Teacher Dashboard</a>
+        </article>
+
+        <!-- Admin card -->
+        <article class="card">
+          <span class="badge">Admin</span>
+          <h3>Manage the LMS platform</h3>
+          <p class="muted">Create courses, approve instructors, manage categories, and issue certificates.</p>
+          <a class="btn btn-outline" href="./admin/index.html">Go to Admin Dashboard</a>
+        </article>
+      </section>
+
+      <p class="footer-note">
+        Note: Backend/API/database integration can be connected later without changing this page structure.
+      </p>
+    </main>
+
+    <script src="./assets/js/app.js"></script>
+  </body>
+</html>
